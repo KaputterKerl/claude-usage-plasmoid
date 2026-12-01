@@ -1,0 +1,20 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.kaputterkerl.claudeusage",
+    "Name": "Claude Usage",
+    "Description": "Shows the 5-hour and weekly Claude usage limits as bars",
+    "Icon": "office-chart-bar",
+    "Version": "1.0",
+    "Authors": [
+      {
+        "Name": "KaputterKerl"
+      }
+    ],
+    "Category": "Online Services",
+    "License": "MIT",
+    "Website": "https://github.com/KaputterKerl/claude-usage-plasmoid",
+    "BugReportUrl": "https://github.com/KaputterKerl/claude-usage-plasmoid/issues"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
